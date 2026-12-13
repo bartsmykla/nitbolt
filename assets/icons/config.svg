@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Configuration</title>
+  <g id="nb-config-base" inkscape:groupmode="layer" inkscape:label="Tracks">
+    <path d="M3 5H7M12 5H21M3 12H13M18 12H21M3 19H6M11 19H21"/>
+  </g>
+  <g id="nb-config-detail" inkscape:groupmode="layer" inkscape:label="Controls" class="nb-detail" style="color:var(--nb-accent,inherit)" stroke="currentColor">
+    <circle cx="9.5" cy="5" r="2.5"/>
+    <circle cx="15.5" cy="12" r="2.5"/>
+    <circle cx="8.5" cy="19" r="2.5"/>
+  </g>
+</svg>

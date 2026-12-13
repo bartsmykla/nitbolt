@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Information</title>
+  <g id="nb-info-base" inkscape:groupmode="layer" inkscape:label="Circle">
+    <circle cx="12" cy="12" r="9.5"/>
+  </g>
+  <g id="nb-info-detail" inkscape:groupmode="layer" inkscape:label="Letter i" class="nb-detail" style="color:var(--nb-accent,inherit)" stroke="currentColor">
+    <path d="M11 11H12.25V16.5M10.5 16.5H14M12 7.5V7.55"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Warning</title>
+  <g id="nb-warning-base" inkscape:groupmode="layer" inkscape:label="Triangle">
+    <path d="M10.25 4.25Q12 1.25 13.75 4.25L21.25 17.5Q22.75 20.5 19.5 20.5H4.5Q1.25 20.5 2.75 17.5Z"/>
+  </g>
+  <g id="nb-warning-detail" inkscape:groupmode="layer" inkscape:label="Exclamation mark" class="nb-detail" style="color:var(--nb-accent,inherit)" stroke="currentColor">
+    <path d="M12 9V13M12 16.5V16.55"/>
+  </g>
+</svg>

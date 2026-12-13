@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 672 672" role="img">
+  <title>Nitbolt</title>
+  <desc>A falcon flies to the right. A bolt separates the two parts of its wing.</desc>
+  <g id="nblx-falcon" inkscape:groupmode="layer" inkscape:label="Falcon" transform="translate(32 88)">
+    <g id="nblx-head" inkscape:groupmode="layer" inkscape:label="Head and beak">
+      <path fill="#0B0D1A" d="M362 223Q522 240 599 309Q636 344 595 403Q586 364 538 373C452 384 338 445 144 495Q277 369 265 353L382 345 451 356Z"/>
+    </g>
+    <g id="nblx-lower" inkscape:groupmode="layer" inkscape:label="Lower wing">
+      <path fill="#00AC94" d="M2 142Q118 161 184 177L214 172 245 217 220 234 128 224Q241 287 382 345Q328 374 265 353Q261 329 218 307Q103 247 2 142Z"/>
+    </g>
+    <g id="nblx-upper" inkscape:groupmode="layer" inkscape:label="Upper wing">
+      <path fill="#00AC94" d="M0 0C268 39 471 113 519 235Q574 270 599 309Q448 218 197 99L305 242 220 234 184 177Q95 99 0 0Z"/>
+    </g>
+    <g id="nblx-eye" inkscape:groupmode="layer" inkscape:label="Eye">
+      <path fill="#FFFFFF" d="M493 279 574 319Q514 360 493 279Z"/>
+    </g>
+  </g>
+</svg>

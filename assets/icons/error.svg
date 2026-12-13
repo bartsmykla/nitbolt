@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Error</title>
+  <g id="nb-error-base" inkscape:groupmode="layer" inkscape:label="Octagon">
+    <path d="M8 2.5H16L21.5 8V16L16 21.5H8L2.5 16V8Z"/>
+  </g>
+  <g id="nb-error-detail" inkscape:groupmode="layer" inkscape:label="Cross" class="nb-detail" style="color:var(--nb-accent,inherit)" stroke="currentColor">
+    <path d="M9 9 15 15M15 9 9 15"/>
+  </g>
+</svg>

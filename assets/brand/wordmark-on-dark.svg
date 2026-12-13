@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="432" height="136" viewBox="0 0 432 136" role="img">
+  <title>Nitbolt</title>
+  <g id="nbdw-word" inkscape:groupmode="layer" inkscape:label="Wordmark" transform="translate(20.5 20)">
+    <g id="nbdw-letters" inkscape:groupmode="layer" inkscape:label="Letters" fill="#F4F7FF" fill-rule="evenodd">
+      <path id="nbdw-n" inkscape:label="n" d="M0 94V27H19V36Q26 25.5 40 25.5C55.5 25.5 64 35.5 64 52V94H43V55C43 46 39 42.5 32 42.5C25.5 42.5 21 47.5 21 56V94Z"/>
+      <path id="nbdw-i" inkscape:label="i" transform="translate(74 0)" d="M0 27H21V94H0Z"/>
+      <path id="nbdw-t" inkscape:label="First t" transform="translate(102 0)" d="M9 27V11L30 6V27H48V44H30V67C30 74 33.25 77 40 77H49L43 94H36C17 94 9 86.5 9 69V44H0V27Z"/>
+      <path id="nbdw-b" inkscape:label="b" transform="translate(157 0)" d="M0 94V0H21V34C26 28 33 25.5 41 25.5C59 25.5 72 40 72 60.5S59 95.5 41 95.5C31.5 95.5 24 92 19.5 85L18.5 94ZM20 60.5C20 71.5 26.5 78.5 35.5 78.5S51 71.5 51 60.5S44.5 42.5 35.5 42.5S20 49.5 20 60.5Z"/>
+      <path id="nbdw-o" inkscape:label="o" transform="translate(235 0)" d="M0 60.5C0 40 15 25.5 36.5 25.5S73 40 73 60.5S58 95.5 36.5 95.5S0 81 0 60.5ZM21 60.5C21 71.5 27 78.5 36.5 78.5S52 71.5 52 60.5S46 42.5 36.5 42.5S21 49.5 21 60.5Z"/>
+      <path id="nbdw-l" inkscape:label="l" transform="translate(316 0)" d="M0 0H21V94H0Z"/>
+      <path id="nbdw-t2" inkscape:label="Last t" transform="translate(344 0)" d="M9 27V11L30 6V27H48V44H30V67C30 74 33.25 77 40 77H49L43 94H36C17 94 9 86.5 9 69V44H0V27Z"/>
+    </g>
+    <g id="nbdw-dot" inkscape:groupmode="layer" inkscape:label="Dot on the i">
+      <path fill="#1BE3BA" transform="translate(74 0)" d="M-2 0L23 10C18 23 0 23 -2 0Z"/>
+    </g>
+  </g>
+</svg>

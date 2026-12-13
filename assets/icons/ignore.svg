@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ignore</title>
+  <g id="nb-ignore-base" inkscape:groupmode="layer" inkscape:label="Eye">
+    <path d="M8 5.85A9.8 9.8 0 0 1 12 5C16 5 19.2 7.3 22 12Q20.9 13.9 19.1 15.7M16.2 18.1Q14.3 19 12 19C8.1 19 4.8 16.7 2 12Q3.2 9.9 5 8.25M9.6 9.6A3.4 3.4 0 0 0 14.4 14.4"/>
+  </g>
+  <g id="nb-ignore-detail" inkscape:groupmode="layer" inkscape:label="Slash" class="nb-detail" style="color:var(--nb-accent,inherit)" stroke="currentColor">
+    <path d="M3 3 21 21"/>
+  </g>
+</svg>

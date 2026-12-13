@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Watch</title>
+  <g id="nb-watch-base" inkscape:groupmode="layer" inkscape:label="Eye">
+    <path d="M2 12C4.8 7.3 8.1 5 12 5S19.2 7.3 22 12C19.2 16.7 15.9 19 12 19S4.8 16.7 2 12Z"/>
+  </g>
+  <g id="nb-watch-detail" inkscape:groupmode="layer" inkscape:label="Iris" class="nb-detail" style="color:var(--nb-accent,inherit)" stroke="currentColor">
+    <circle cx="12" cy="12" r="3.25"/>
+  </g>
+</svg>
