@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lint</title>
+  <g id="nb-lint-base" inkscape:groupmode="layer" inkscape:label="Scan area">
+    <path d="M3 8V5Q3 3 5 3H8M16 3H19Q21 3 21 5V8M21 16V19Q21 21 19 21H16M8 21H5Q3 21 3 19V16"/>
+  </g>
+  <g id="nb-lint-detail" inkscape:groupmode="layer" inkscape:label="Bolt" class="nb-detail" style="color:var(--nb-accent,inherit)" stroke="currentColor">
+    <path stroke="none" fill="currentColor" d="M14.75 4 6.6 13.2H11.4L9.25 20 17.4 10.8H12.6Z"/>
+  </g>
+</svg>

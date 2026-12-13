@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Report</title>
+  <g id="nb-report-base" inkscape:groupmode="layer" inkscape:label="Document">
+    <path d="M14 2H6Q4 2 4 4V20Q4 22 6 22H18Q20 22 20 20V8ZM14 2V8H20"/>
+  </g>
+  <g id="nb-report-detail" inkscape:groupmode="layer" inkscape:label="Bars" class="nb-detail" style="color:var(--nb-accent,inherit)" stroke="currentColor">
+    <path d="M8 17V14M12 17V11M16 17V15"/>
+  </g>
+</svg>

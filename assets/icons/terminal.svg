@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Terminal</title>
+  <g id="nb-terminal-base" inkscape:groupmode="layer" inkscape:label="Window">
+    <rect x="2" y="4" width="20" height="16" rx="3"/>
+  </g>
+  <g id="nb-terminal-detail" inkscape:groupmode="layer" inkscape:label="Prompt" class="nb-detail" style="color:var(--nb-accent,inherit)" stroke="currentColor">
+    <path d="M6.5 8.5 10 12 6.5 15.5M13 15.5H17.5"/>
+  </g>
+</svg>

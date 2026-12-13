@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="24" height="24" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Syntax tree</title>
+  <g id="nb-tree-base" inkscape:groupmode="layer" inkscape:label="Branches">
+    <path d="M12 8V12M5 16V13Q5 12 6 12H18Q19 12 19 13V16"/>
+  </g>
+  <g id="nb-tree-detail" inkscape:groupmode="layer" inkscape:label="Nodes" class="nb-detail" style="color:var(--nb-accent,inherit)" stroke="currentColor">
+    <rect x="9" y="2" width="6" height="6" rx="1.5"/>
+    <rect x="2" y="16" width="6" height="6" rx="1.5"/>
+    <rect x="16" y="16" width="6" height="6" rx="1.5"/>
+  </g>
+</svg>
