@@ -1,9 +1,6 @@
 <h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/nitbolt-on-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/brand/nitbolt-on-light.svg">
-    <img src="assets/brand/nitbolt.svg" alt="Nitbolt" width="380">
-  </picture>
+  <img src="assets/brand/nitbolt-on-light.svg#gh-light-mode-only" alt="Nitbolt" width="380">
+  <img src="assets/brand/nitbolt-on-dark.svg#gh-dark-mode-only" alt="Nitbolt" width="380">
 </h1>
 
 <p align="center"><strong>A fast, extensible linter for multiple&nbsp;languages</strong></p>
